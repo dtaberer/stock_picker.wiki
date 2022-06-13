@@ -25,6 +25,9 @@ You need to buy before you can sell Pay attention to edge cases like when the lo
 `Bought at  on day 1`
 `Sold at 5 on day 4`
 `Maximum profit is: 2`
+
+It returns the day indices of the corresponding maximum profit
+
 `=> [1, 4]`
 
 
